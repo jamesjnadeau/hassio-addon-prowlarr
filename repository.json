@@ -1,0 +1,6 @@
+{
+  "name": "HA Prowlarr Add-on by jamesjnadeau",
+  "udev": true,
+  "url": "https://github.com/jamesjnadeau/hassio-addon-prowlarr",
+  "maintainer": "jamesjnadeau"
+}
